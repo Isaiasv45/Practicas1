@@ -1,6 +1,6 @@
 # Isa Calculator
 
-[![CI](https://github.com/Isaiasv45/Practicas1/actions/workflows/ci.yml/badge.svg)](https://github.com/Isaiasv45/Practicas1/actions/workflows/ci.yml)
+[![CI](https://github.com/Isaiasv45/isa-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/Isaiasv45/isa-calculator/actions/workflows/ci.yml)
 ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-12-239120?logo=csharp)
 
